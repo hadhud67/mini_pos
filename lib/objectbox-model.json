@@ -1,0 +1,208 @@
+{
+  "_note1": "KEEP THIS FILE! Check it into a version control system (VCS) like git.",
+  "_note2": "ObjectBox manages crucial IDs for your object model. See docs for details.",
+  "_note3": "If you have VCS merge conflicts, you must resolve them according to ObjectBox docs.",
+  "entities": [
+    {
+      "id": "1:6787484538172722479",
+      "lastPropertyId": "4:10348087667734938",
+      "name": "CategoryEntity",
+      "properties": [
+        {
+          "id": "1:5409402026934416475",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:3790049314132265832",
+          "name": "name",
+          "type": 9
+        },
+        {
+          "id": "3:708657700620341303",
+          "name": "colorHex",
+          "type": 6
+        },
+        {
+          "id": "4:10348087667734938",
+          "name": "iconName",
+          "type": 9
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "2:2983303913466249248",
+      "lastPropertyId": "4:2095662171995384415",
+      "name": "ContainerComponentEntity",
+      "properties": [
+        {
+          "id": "1:8007872208643027521",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:7568782781533876300",
+          "name": "transactionLineId",
+          "type": 6
+        },
+        {
+          "id": "3:6494975878692197112",
+          "name": "itemId",
+          "type": 6
+        },
+        {
+          "id": "4:2095662171995384415",
+          "name": "ratio",
+          "type": 8
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "3:512059799560135595",
+      "lastPropertyId": "7:2894090252581290500",
+      "name": "ItemEntity",
+      "properties": [
+        {
+          "id": "1:8854520451024218848",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:2381306720142917706",
+          "name": "name",
+          "type": 9
+        },
+        {
+          "id": "3:7641846190653999344",
+          "name": "sku",
+          "type": 9
+        },
+        {
+          "id": "4:7700445183480597681",
+          "name": "categoryId",
+          "type": 6
+        },
+        {
+          "id": "5:4567434033329033763",
+          "name": "priceHT",
+          "type": 8
+        },
+        {
+          "id": "6:2286773300727576703",
+          "name": "isActive",
+          "type": 1
+        },
+        {
+          "id": "7:2894090252581290500",
+          "name": "createdAt",
+          "type": 10
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "4:4442301367156972884",
+      "lastPropertyId": "7:7842748533097760671",
+      "name": "TransactionEntity",
+      "properties": [
+        {
+          "id": "1:583350089552862430",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:4090303406921039121",
+          "name": "type",
+          "type": 9
+        },
+        {
+          "id": "3:5854715987640248167",
+          "name": "createdAt",
+          "type": 10
+        },
+        {
+          "id": "4:2878944290668884073",
+          "name": "totalHT",
+          "type": 8
+        },
+        {
+          "id": "5:5774525046215924860",
+          "name": "vatAmount",
+          "type": 8
+        },
+        {
+          "id": "6:841393738045074371",
+          "name": "totalTTC",
+          "type": 8
+        },
+        {
+          "id": "7:7842748533097760671",
+          "name": "receiptPath",
+          "type": 9
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "5:6139553254486947698",
+      "lastPropertyId": "7:8837857333812253083",
+      "name": "TransactionLineEntity",
+      "properties": [
+        {
+          "id": "1:4293516200232171509",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:7289652664228989452",
+          "name": "transactionId",
+          "type": 6
+        },
+        {
+          "id": "3:272538260104649505",
+          "name": "kind",
+          "type": 9
+        },
+        {
+          "id": "4:3178489341920233492",
+          "name": "itemId",
+          "type": 6
+        },
+        {
+          "id": "5:6291607257896500915",
+          "name": "qty",
+          "type": 8
+        },
+        {
+          "id": "6:3316489509883043837",
+          "name": "unitPriceHT",
+          "type": 8
+        },
+        {
+          "id": "7:8837857333812253083",
+          "name": "lineTotalHT",
+          "type": 8
+        }
+      ],
+      "relations": []
+    }
+  ],
+  "lastEntityId": "5:6139553254486947698",
+  "lastIndexId": "0:0",
+  "lastRelationId": "0:0",
+  "lastSequenceId": "0:0",
+  "modelVersion": 5,
+  "modelVersionParserMinimum": 5,
+  "retiredEntityUids": [],
+  "retiredIndexUids": [],
+  "retiredPropertyUids": [],
+  "retiredRelationUids": [],
+  "version": 1
+}
